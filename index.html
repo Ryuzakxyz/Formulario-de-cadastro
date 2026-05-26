@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>formulario</title>
+</head>
+<body>
+    <header>
+        <h1>Formulário de Cadastro</h1>
+<hr>
+    </header>
+    <main>
+        <fieldset>
+        <legend>Preencha o formulário abaixo:</legend>
+        <form action="processar_formulario" method="post">
+            <label for="nome">Nome:</label>
+            <input type="text" id="nome" name="nome" required>
+            <br><br>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+            <br><br>
+
+            <label for="senha">Senha:</label>
+            <input type="password" id="senha" name="senha" required>
+            <br><br>
+
+            <label for="idade">Idade:</label>
+            <input type="number" id="idade" name="idade" required>
+            <br><br>
+
+            <label for="Estado">Estado:</label>
+            <select name="estado" id="estado" required>
+                <option value="SP">São Paulo</option>
+                <option value="RJ">Rio de Janeiro</option>
+                <option value="MG">Minas Gerais</option>
+                <option value="RS">Rio Grande do Sul</option>
+                <option value="BA">Bahia</option>
+            </select>
+            <br><br>
+         
+
+            <label for="genero">Gênero:</label><br>
+            <input type="radio" name="genero" id="masculino" value="m" />
+
+            <label for="masculino">Masculino</label><br>
+            <input type="radio" name="genero" id="feminino" value="f" />
+            <label for="feminino">Feminino</label><br><br>
+
+            <label for="mensagem">Mensagem:</label><br>
+            <textarea name="mensagem" rows="5" cols="40"></textarea><br><br>
+
+            <label for="Nivel de formação">Nível de formação:</label>
+            <select name="nivel_formacao" id="nivel_formacao" required>
+                <option value="fundamental">Fundamental</option>
+                <option value="medio">Médio</option>
+                <option value="superior">Superior</option>
+                <option value="pos_graduacao">Pós-graduação</option>
+            </select>
+            <br><br>
+            <label for="data de formação">Data de formação (opcional):</label>
+            <input type="date" id="data_formacao" name="data_formacao">
+            <br><br>
+            <label for="preferências de area">Preferências de área:</label>
+            <select name="preferencias_area[]" id="preferencias_area" required>
+                <option value="informatica">Informática</option>
+                <option value="administracao">Administração</option>
+                <option value="engenharia">Engenharia</option>
+                <option value="medicina">Medicina</option>
+            </select>
+            <br><br>
+<label for="preferencias de turno">Preferências de turno:</label><br>
+            <select name="preferencias_turno[]" id="preferencias_turno" required>
+                <option value="manha">Manhã</option>
+                <option value="noite">Noite</option>
+            </select>
+                </fieldset>
+                <br><br>    
+
+            <input type="submit" value="Cadastrar">
+            
+        </form>
+    </main>
+
+    <footer>
+        <p>© 2026 Formulário de Cadastro. Todos os direitos reservados.</p>
+
+    </footer>
+
+    
+</body>
+</html>
